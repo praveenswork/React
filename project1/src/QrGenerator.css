@@ -1,0 +1,56 @@
+* {
+  box-sizing: border-box;
+}
+.qr-main-container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.qr-image {
+  /* width: 250px;
+  height: 250px; */
+  box-shadow: 0px 3px 6px black;
+}
+label {
+  display: block;
+  margin: 10px;
+  color: #ff4949;
+}
+input[type="text"] {
+  padding: 12px;
+  margin-bottom: 10px;
+  width: 50%;
+  font-size: 16px;
+  border: 2px solid #ff4949;
+  border-radius: 5px;
+}
+button {
+  padding: 10px 20px;
+  color: white;
+  font-size: 18px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.5s;
+}
+
+.generate-qr {
+  background-color: #ff4949;
+  margin-left: 0;
+}
+.generate-qr:disabled {
+  background-color: #922222;
+  cursor: not-allowed;
+}
+.downlode-qr {
+  background-color: #51ff00f1;
+  margin-left: 15px;
+}
+.generate-qr:hover {
+  background-color: #922222;
+}
+.downlode-qr:hover {
+  background-color: #367518f1;
+}
