@@ -8,7 +8,7 @@ import snowIcon from "./assets/snow.png";
 import humidityIcon from "./assets/humidity.png";
 import clearIcon from "./assets/clear.png";
 
-let API_KEY = "a8f37bd9d274620a782913c1ac35f91d";
+const API_KEY = import.meta.env.VITE_WEATHER_API_KEY;
 
 const WeatherDetails = ({
   icon,
